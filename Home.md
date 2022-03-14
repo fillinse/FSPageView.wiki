@@ -8,8 +8,12 @@
 # cover
 ![Mar-14-2022 10-15-24](https://user-images.githubusercontent.com/12652792/158093742-83db6e53-7d48-4fee-a733-463c9423be7c.gif)
 
-# 核心代码
-`         TabView(selection: $selectedIndex){
-            content()
-         }
+# 核心代码       
+`   TabView(selection: $selectedIndex){  
+
+        content()  
+
+    }
+         .tabViewStyle(.page(indexDisplayMode: .never))
 `
+TabView不仅仅是tab控制器，也能实现分页控制，在UIKit也是这样。需要注意的是tabViewStyle，设置好属性就行
